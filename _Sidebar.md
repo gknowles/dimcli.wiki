@@ -14,5 +14,5 @@
 [12 Counting](Counting)  
 [13 Variable Modifiers](Variable Modifiers)  
 [14 Life After Parsing](Life After Parsing)  
-[15 Keep it quiet](Keep it quiet)  
+[15 Keep It Quiet](Keep It Quiet)  
 
