@@ -22,7 +22,7 @@ Making command line interfaces fun.
 The command line interface (Cli) maps arguments to variables by name
 and position.
 
-### What's the programmer experience?
+### How does it feel?
 ```C++
 int main(int argc, char * argv[]) {
     Cli cli;
