@@ -32,6 +32,7 @@ Options:
   --help               Show this message and exit.
   -c, --count INTEGER  times to say hello
   --name STRING        who to greet
+
 $ a.out --count=3
 Using the unknown name.
 Hello Unknown!
