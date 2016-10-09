@@ -18,7 +18,8 @@ $ a.out --help
 Usage: a.out [OPTIONS]  
 
 Options:  
-  --help    Show this message and exit.  
+  --help    Show this message and exit.
+
 $ a.out
 Does the apple have a worm? No!
 ```
