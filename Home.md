@@ -1,4 +1,4 @@
-Making command line interfaces fun.
+Making command line interfaces fun to write.
 
 ### Main features:
 - parses directly to c++ variables (or makes proxies for them)
