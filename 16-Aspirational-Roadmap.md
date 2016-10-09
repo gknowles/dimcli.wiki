@@ -1,0 +1,7 @@
+- callbacks
+- help text and formatting options
+- load from environment variables?
+- support /name:value syntax
+- composable subcommands
+- access to unrecognized named options?
+- tuple arguments
