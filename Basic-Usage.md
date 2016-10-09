@@ -24,6 +24,6 @@ $ a.out
 Does the apple have a worm? No!
 ```
 
-The EX_* constants (along with standard values) in sysexits.h on most unixes, 
-althrough it might not be in any standard. dimcli defines them on Windows if
-they don't exist.
+The EX_* constants (along with standard values) are in sysexits.h on most 
+unixes, althrough it may not be in any standard. dimcli defines them on 
+Windows if they don't exist.
