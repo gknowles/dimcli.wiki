@@ -7,7 +7,7 @@ Making command line interfaces fun.
   - assignable from std::string or has an istream extraction operator
 - help page generation
 
-### What does it look like?
+### What's the programmer experience?
 ```C++
 int main(int argc, char * argv[]) {
     Cli cli;
