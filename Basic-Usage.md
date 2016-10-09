@@ -2,6 +2,9 @@ After inspecting args Cli::parser() returns false if it thinks the program
 should exit. Cli::exitCode() will be set to either EX_OK (because of an early 
 exit like --help) or EX_USAGE for bad arguments.
 
+The EX_* constants (along with standard values) in sysexits.h on most unixes, 
+althrough it might not be in any standard.
+
 ```C++
 int main(int argc, char * argv[]) {
     Cli cli;
