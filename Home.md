@@ -25,15 +25,6 @@ int main(int argc, char * argv[]) {
 
 What it looks like when run: 
 ```console
-$ a.out --count=3
-Using the unknown name.
-Hello Unknown!
-Hello Unknown!
-Hello Unknown!
-```
-
-It automatically generates reasonably formatted help pages:
-```console
 $ a.out --help
 Usage: a.out [OPTIONS]
 
@@ -41,4 +32,9 @@ Options:
   --help               Show this message and exit.
   -c, --count INTEGER  times to say hello
   --name STRING        who to greet
+$ a.out --count=3
+Using the unknown name.
+Hello Unknown!
+Hello Unknown!
+Hello Unknown!
 ```
