@@ -3,7 +3,7 @@ to predefined variables. This can be used to set a global flag, or populate an
 options struct that you access later.
 
 You can also point multiple arguments at the same variable, as is common with
-[feature switches](#feature-switches).
+[feature switches](Feature Switches).
 
 For example:
 ```C++
