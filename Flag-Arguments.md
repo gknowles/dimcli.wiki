@@ -6,7 +6,7 @@ be changed in two ways:
   - explicitly using the "!" modifier
   - define a long name and use the implicitly created "no-" prefix version
 - use Arg<T>::flagValue() to set the value, see 
-  [feature switches](#feature-switches).
+  [feature switches](Feature Switches).
 
 ```C++
 int main(int argc, char * argv[]) {
