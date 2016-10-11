@@ -5,6 +5,7 @@ exit like --help) or EX_USAGE for bad arguments.
 ~~~ c++
 #include "dim/cli.h"
 #include <iostream>
+using namespace std;
 
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
