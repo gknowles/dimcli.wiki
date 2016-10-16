@@ -1,16 +1,19 @@
 Making command line interfaces fun for kids of all ages.
 
-### Main features:
+Main features:
+
 - parses directly to c++ variables (or makes proxies for them)
 - supports parsing to any type that is:
   - default constructable
+  - copyable
   - assignable from std::string or has an istream extraction operator
 - help page generation
 
-### How does it feel?
-```C++
+How does it feel?
+
+~~~ cpp
 int main(int argc, char * argv[]) {
-    Cli cli;
+    Dim::Cli cli;
     auto & count = cli.arg<int>("c count", 1).desc("times to say hello");
     auto & name = cli.arg<string>("name", "Unknown").desc("who to greet");
     if (!cli.parse(cerr, argc, argv))
@@ -21,10 +24,11 @@ int main(int argc, char * argv[]) {
         cout << "Hello " << *name << "!" << endl;
     return EX_OK;
 }
-```
+~~~
 
 What it looks like when run: 
-```console
+
+~~~ console
 $ a.out --help
 Usage: a.out [OPTIONS]
 
@@ -38,4 +42,4 @@ Using the unknown name.
 Hello Unknown!
 Hello Unknown!
 Hello Unknown!
-```
+~~~
