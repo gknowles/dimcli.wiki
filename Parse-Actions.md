@@ -4,7 +4,7 @@ the program. Or provide more detailed errors about badly formatted arguments.
 
 Parsing actions are attached to arguments and get invoked when a value becomes 
 available for it. Any std::function compatible object that accepts references 
-to the cli, argument, and source value as parameters can be used. The function 
+to cli, argument, and source value as parameters can be used. The function 
 should:
 
 - Parse the source string and use the result to set the value (or push back 
