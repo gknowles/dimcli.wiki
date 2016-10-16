@@ -6,7 +6,7 @@ Use cli.arg\<T>(names, defaultValue) to link argument names to a target
 variable. It returns a proxy object that can be used like a pointer (* and ->) 
 to access the target directly.
 
-~~~ c++
+~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     auto & fruit = cli.arg<string>("fruit", "apple");
@@ -32,10 +32,12 @@ $ a.out --fruit=orange
 Does the orange have a worm? No!
 ~~~
 
-Add a description:
+Add a description and change the value's name in the description:
 
-~~~ c++
-auto & fruit = cli.arg<string>("fruit", "apple").desc("type of fruit");
+~~~ cpp
+auto & fruit = cli.arg<string>("fruit", "apple")
+    .desc("type of fruit")
+    .descValue("FRUIT");
 ~~~
 And you get:
 
@@ -44,6 +46,6 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --help          Show this message and exit.  
-  --fruit STRING  type of fruit
+  --help         Show this message and exit.  
+  --fruit FRUIT  type of fruit
 ~~~
