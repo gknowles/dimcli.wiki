@@ -1,6 +1,6 @@
 Sometimes, you want an argument to completely change the execution flow. For 
-instance, if you want --version to print the version and immediately exit the 
-program. Or provide more detailed errors about badly formatted arguments.
+instance, if you want "--version" to print the version and immediately exit 
+the program. Or provide more detailed errors about badly formatted arguments.
 
 Parsing actions are attached to arguments and get invoked when a value becomes 
 available for it. Any std::function compatible object that has a accepts the 
