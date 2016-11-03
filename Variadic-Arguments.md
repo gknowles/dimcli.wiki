@@ -1,9 +1,10 @@
 Allows for a specific (or unlimited) number of arguments to be returned in a 
-vector. Variadic arguments are declared using Cli::argVec() which binds 
-to a std::vector<T>.
+vector. Variadic arguments are declared using cli.argVec() which binds 
+to a std::vector\<T>.
 
 Example: 
-```C++
+
+~~~ cpp
 // printing vectors as comma separated is annoying...
 template<typename T> 
 ostream & operator<< (ostream & os, const vector<T> & v) {
@@ -17,7 +18,7 @@ ostream & operator<< (ostream & os, const vector<T> & v) {
 }
 
 int main(int argc, char * argv[]) {
-    Cli cli;
+    Dim::Cli cli;
     vector<string> oranges;
     cli.argVec(&oranges, "o orange").desc("oranges");
     auto & apples = cli.argVec<string>("[apple]").desc("red fruit");
@@ -27,12 +28,13 @@ int main(int argc, char * argv[]) {
     cout << "(" << *apples << ") and (" << *oranges << ") don't compare.";
     return EX_OK;
 }
-```
-And from the command line:
-```console
+~~~
+View from the command line:
+
+~~~ console
 $ a.out --help
 Usage: a.out [OPTIONS] [apple...]
-  apple     red fruit
+  apple                red fruit
 
 Options:
   --help               Show this message and exit.
@@ -40,4 +42,4 @@ Options:
 
 $ a.out -o mandarin -onavel "red delicious" honeycrisp
 (red delicious, honeycrisp) and (mandarin, navel) don't compare.
-```
+~~~
