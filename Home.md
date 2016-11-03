@@ -1,6 +1,6 @@
 Making command line interface implementation fun for kids of all ages.
 
-- focus on easy of programmatic access to arguments 
+- focus on ease of programmatic access to arguments 
 - parses directly to c++ variables (or makes proxies for them)
 - supports parsing to any type that is:
   - default constructable
