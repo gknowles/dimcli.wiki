@@ -1,4 +1,4 @@
-Allows for a specific (or unlimited) number of arguments to be returned in a 
+Allows for an unlimited (or specific) number of arguments to be returned in a 
 vector. Variadic arguments are declared using cli.argVec() which binds 
 to a std::vector\<T>.
 
@@ -25,7 +25,7 @@ int main(int argc, char * argv[]) {
     if (!cli.parse(cerr, argc, argv)) {
         return cli.exitCode();
     }
-    cout << "(" << *apples << ") and (" << *oranges << ") don't compare.";
+    cout << "Comparing (" << *apples << ") and (" << *oranges << ").";
     return EX_OK;
 }
 ~~~
@@ -41,5 +41,5 @@ Options:
   -o, --orange STRING  oranges
 
 $ a.out -o mandarin -onavel "red delicious" honeycrisp
-(red delicious, honeycrisp) and (mandarin, navel) don't compare.
+Comparing (red delicious, honeycrisp) and (mandarin, navel).
 ~~~
