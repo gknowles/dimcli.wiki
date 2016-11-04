@@ -1,7 +1,6 @@
 Making command line interface implementation fun for kids of all ages.
 
-- focus on ease of programmatic access to arguments 
-- parses directly to c++ variables (or makes proxies for them)
+- parses directly to supplied (or implicitly created) variables
 - supports parsing to any type that is:
   - default constructable
   - copyable
@@ -11,6 +10,10 @@ Making command line interface implementation fun for kids of all ages.
 How does it feel?
 
 ~~~ cpp
+#include "dim/cli.h"
+#include <iostream>
+using namespace std;
+
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     auto & count = cli.arg<int>("c n count", 1).desc("times to say hello");
