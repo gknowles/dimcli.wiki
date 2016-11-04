@@ -1,7 +1,7 @@
 Sometimes, you want an argument to completely change the execution flow. For 
 instance, provide more detailed errors about badly formatted arguments. Or if 
 you want "--version" to print some crazy ascii artwork and exit the program 
-(for a non-crazy version use [versionArg](#version_action)).
+(for a non-crazy version use [versionArg](Version Action)).
 
 Parsing actions are attached to arguments and get invoked when a value becomes 
 available for it. Any std::function compatible object that accepts references 
