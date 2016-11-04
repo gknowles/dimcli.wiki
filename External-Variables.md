@@ -35,4 +35,4 @@ Does the apple have a worm? Yes :(
 ~~~
 
 You can also point multiple arguments at the same variable, as is common with
-[feature switches](#feature-switches).
+[feature switches](Feature Switches).
