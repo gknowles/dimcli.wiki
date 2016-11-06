@@ -1,12 +1,13 @@
 After inspecting args cli.parse() returns false if it thinks the program 
-should exit, in which case cli.exitCode() is either EX_OK (because of an 
-early exit like --help) or EX_USAGE for bad arguments. Otherwise the command 
-line was valid, arguments have been parsed to their variables, and 
+should exit, in which case cli.exitCode() is either EX_OK (0) or EX_USAGE (64) 
+for a early exit like --help bad arguments respectively. Otherwise the 
+command line was valid, arguments have been parsed to their variables, and 
 cli.exitCode() is EX_OK.
 
 ~~~ cpp
 #include "dim/cli.h"
 #include <iostream>
+#include <sysexits.h>
 using namespace std;
 
 int main(int argc, char * argv[]) {
@@ -32,5 +33,6 @@ Does the apple have a worm? No!
 ~~~
 
 The EX_* constants (along with standard values) are in sysexits.h on most 
-unixes, althrough it may not be in any standard. dimcli defines them on 
-Windows if they don't exist.
+unixes, althrough it may not be in any standard. Equivalent enum values
+Dim::kExitOk and Dim::kExitUsage are defined, which can be useful on Windows
+where <sysexits.h> doesn't exist.
