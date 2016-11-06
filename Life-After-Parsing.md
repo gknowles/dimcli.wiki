@@ -3,7 +3,8 @@ cli.parse() to populate them.
 
 If you use the proxy object returned from cli.arg\<T>() you can dereference it 
 like a smart pointer to get at the value. In addition, you can test whether 
-it was explicitly set and get the argument name that populated it.
+it was explicitly set, find the argument name that populated it, and get the 
+position in argv\[] it came from.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
@@ -14,7 +15,8 @@ int main(int argc, char * argv[]) {
     if (!name) {
         cout << "Using the unknown name." << endl;
     } else {
-        cout << "Name selected using " << name.from() << endl;
+        cout << "Name from argv[" << name.pos() << "] "
+            << "requested with " << name.from() << endl;
     }
     cout << "Hello " << *name << "!" << endl;
     return EX_OK;
@@ -30,6 +32,6 @@ $ a.out -n John
 Name selected using -n
 Hello John!
 $ a.out --name Mary
-Name selected using --name
+Name from argv[2] requested with --name
 Hello Mary!
 ~~~
