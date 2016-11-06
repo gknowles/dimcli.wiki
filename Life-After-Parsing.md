@@ -1,4 +1,4 @@
-If you are using external varaibles you just access them directly after using 
+If you are using external variables you just access them directly after using 
 cli.parse() to populate them.
 
 If you use the proxy object returned from cli.arg\<T>() you can dereference it 
@@ -15,8 +15,8 @@ int main(int argc, char * argv[]) {
     if (!name) {
         cout << "Using the unknown name." << endl;
     } else {
-        cout << "Name from argv[" << name.pos() << "] "
-            << "requested with " << name.from() << endl;
+        cout << "Name selected using " << name.from()
+            << " from argv[" << name.pos() << "]" << endl;
     }
     cout << "Hello " << *name << "!" << endl;
     return EX_OK;
@@ -32,6 +32,6 @@ $ a.out -n John
 Name selected using -n
 Hello John!
 $ a.out --name Mary
-Name from argv[2] requested with --name
+Name selected using --name from argv[2]
 Hello Mary!
 ~~~
