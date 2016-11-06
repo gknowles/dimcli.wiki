@@ -21,6 +21,7 @@ int main(int argc, char * argv[]) {
         prog += "!!!!111";
     }
     cout << "I am " << prog;
+    return EX_OK;
 }
 ```
 What you see:
