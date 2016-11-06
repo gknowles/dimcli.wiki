@@ -1,7 +1,7 @@
 Sometimes, you want an argument to completely change the execution flow. For 
 instance, provide more detailed errors about badly formatted arguments. Or if 
 you want "--version" to print some crazy ascii artwork and exit the program 
-(for a non-crazy version use [versionArg](Version Action)).
+(for a non-crazy --version use [arg.versionArg()](Version Action) ).
 
 Parsing actions are attached to arguments and get invoked when a value becomes 
 available for it. Any std::function compatible object that accepts references 
@@ -16,8 +16,8 @@ should:
 
 Other things to keep in mind:
 
-- You can use arg.from() to get the argument name that the value was attached
-  to on the command line.
+- You can use arg.from() and arg.pos() to get the argument name that the value 
+  was attached to on the command line and its position in argv\[].
 - For bool arguments the source value string will always be either "0" or "1".
 
 Here's an action that multiples multiple values together:
