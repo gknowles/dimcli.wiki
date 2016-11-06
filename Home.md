@@ -13,6 +13,7 @@ How does it feel?
 ~~~ cpp
 #include "dim/cli.h"
 #include <iostream>
+#include <sysexits.h>
 using namespace std;
 
 int main(int argc, char * argv[]) {
