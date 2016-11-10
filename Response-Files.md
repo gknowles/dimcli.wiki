@@ -26,13 +26,30 @@ Usage: a.out [OPTIONS] [words...]
 Options:
   --help    Show this message and exit.
 
-$ a.out a b c
-Words: a b c
+$ a.out a b
+Words: a b
+$ echo c >one.rsp
+$ a.out a b @one.rsp d
+Words: a b c d
+~~~
+Response files can be used multiple times and the arguments in them can be 
+broken into multiple lines:
+
+~~~ console
 $ echo d >one.rsp
 $ echo e >>one.rsp
-$ a.out a b c @one.rsp f
-Words: a b c d e f
+$ a.out x @one.rsp y @one.rsp
+Words: x d e y d e
 ~~~
-Response files can be nested, and when a response file contains a reference 
+Response files also can be nested, when a response file contains a reference 
 to another response file the path is relative to the parent response file, 
 not to the working directory.
+
+~~~ console
+$ md rsp & cd rsp
+$ echo one @more.rsp >one.rsp
+$ echo two three >more.rsp
+$ cd ..
+$ a.out @rsp/one.rsp
+Words: one two three
+~~~
