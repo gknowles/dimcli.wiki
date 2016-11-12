@@ -24,9 +24,10 @@ $ a.out --help
 Usage: a.out [OPTIONS]  
 
 Options:  
-  --help          Show this message and exit.  
   --fruit STRING  type of fruit
   -w, --worm      make it icky
+
+  --help          Show this message and exit.  
 
 $ a.out --fruit=orange
 Does the orange have a worm? No!
