@@ -45,8 +45,9 @@ Let's do some math!
 $ a.out --help
 usage: a.out [OPTIONS]
 Options:
-  --help            Show this message and exit.
   -n, --number=NUM  numbers to multiply
+
+  --help            Show this message and exit.
 
 $ a.out
 The product is: 1
