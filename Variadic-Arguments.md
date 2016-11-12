@@ -37,8 +37,9 @@ Usage: a.out [OPTIONS] [apple...]
   apple                red fruit
 
 Options:
-  --help               Show this message and exit.
   -o, --orange STRING  oranges
+
+  --help               Show this message and exit.
 
 $ a.out -o mandarin -onavel "red delicious" honeycrisp
 Comparing (red delicious, honeycrisp) and (mandarin, navel).
