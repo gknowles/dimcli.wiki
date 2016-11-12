@@ -37,9 +37,7 @@ before any optional ones):
 
 ~~~ console
 $ a.out --help  
-Usage: a.out [OPTIONS] <pear> [apple]  
-  pear                        pears are yellow
-  apple                       apples are red
+Usage: a.out [options] pear [apple]  
 
 Options:  
   -a, --apple STRING          apples are red
