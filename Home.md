@@ -37,9 +37,10 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --help                   Show this message and exit.
   -c, -n, --count INTEGER  times to say hello
   --name STRING            who to greet
+
+  --help                   Show this message and exit.
 
 $ a.out --count=3
 Using the unknown name.
