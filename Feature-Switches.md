@@ -23,9 +23,10 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --help        Show this message and exit.
   -a            red fruit
   -o, --orange  oranges
+
+  --help        Show this message and exit.
 
 $ a.out
 Does the apple have a worm? No!
