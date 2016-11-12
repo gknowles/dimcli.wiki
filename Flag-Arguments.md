@@ -30,9 +30,10 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --help    Show this message and exit. 
   --shout, --no-whisper / --no-shout, --whisper
             I can't hear you!
+
+  --help    Show this message and exit. 
 
 $ a.out
 I am a.out
