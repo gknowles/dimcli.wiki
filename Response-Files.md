@@ -53,3 +53,6 @@ $ cd ..
 $ a.out @rsp/one.rsp
 Words: one two three
 ~~~
+
+While generally useful response file processing can be disabled with 
+cli.responseFiles(false).
