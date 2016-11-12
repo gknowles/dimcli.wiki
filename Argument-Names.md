@@ -42,10 +42,11 @@ Usage: a.out [OPTIONS] <pear> [apple]
   apple                       apples are red
 
 Options:  
-  --help                      Show this message and exit.  
   -a, --apple STRING          apples are red
   --apricot, --orange / -o, --no-orange  
                               oranges are orange
+
+  --help                      Show this message and exit.  
 ~~~
 
 When named arguments are added they replace any previous rule with the same 
