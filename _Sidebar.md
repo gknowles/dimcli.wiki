@@ -14,7 +14,7 @@
 [13 Counting](Counting)  
 [14 Parse Actions](Parse Actions)  
 [15 Version Action](Version Action)  
-[16 Variable Modifiers](Variable Modifiers)  
+[16 Option Modifiers](Option Modifiers)  
 [17 Life After Parsing](Life After Parsing)  
 [18 Keep It Quiet](Keep It Quiet)  
 
