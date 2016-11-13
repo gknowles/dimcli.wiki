@@ -7,7 +7,7 @@ What you write:
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    auto & words = cli.argVec<string>("[words]").desc("Things you say.");
+    auto & words = cli.optVec<string>("[words]").desc("Things you say.");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     cout << "Words:";
@@ -54,5 +54,5 @@ $ a.out @rsp/one.rsp
 Words: one two three
 ~~~
 
-While generally useful response file processing can be disabled with 
+While generally useful response file processing can be disabled via 
 cli.responseFiles(false).
