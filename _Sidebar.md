@@ -17,8 +17,8 @@ Advanced
 - [10 Optional Values](Optional Values)  
 - [11 Feature Switches](Feature Switches)  
 - [12 Parse Actions](Parse Actions)  
-- [13 Keep It Quiet](Keep It Quiet)  
-- [14 Response Files](Response Files)  
+- [13 Response Files](Response Files)  
+- [14 Keep It Quiet](Keep It Quiet)  
 
 Options and Modifiers
 - [15 Version Option](Version Action)  
