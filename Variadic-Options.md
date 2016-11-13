@@ -1,18 +1,17 @@
-Allows for an unlimited (or specific) number of arguments to be returned in a 
-vector. Variadic arguments are declared using cli.argVec() which binds 
-to a std::vector\<T>.
+Allows for an unlimited (or specific) number of values to be returned in a 
+vector. Variadic options are declared using cli.optVec() which binds to a 
+std::vector\<T>.
 
 Example: 
 
 ~~~ cpp
-// printing vectors as comma separated is annoying...
+// printing a comma separated list is annoying...
 template<typename T> 
 ostream & operator<< (ostream & os, const vector<T> & v) {
-    auto b = v.begin();
-    auto e = v.end();
-    if (b != e) {
-        os << *b++;
-        for (; b != e; ++b) os << ", " << *b;
+    auto i = v.begin(), e = v.end();
+    if (i != e) {
+        os << *i++;
+        for (; i != e; ++i) os << ", " << *i;
     }
     return os;
 }
@@ -20,8 +19,8 @@ ostream & operator<< (ostream & os, const vector<T> & v) {
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     vector<string> oranges;
-    cli.argVec(&oranges, "o orange").desc("oranges");
-    auto & apples = cli.argVec<string>("[apple]").desc("red fruit");
+    cli.optVec(&oranges, "o orange").desc("oranges");
+    auto & apples = cli.optVec<string>("[apple]").desc("red fruit");
     if (!cli.parse(cerr, argc, argv)) {
         return cli.exitCode();
     }
@@ -34,7 +33,7 @@ View from the command line:
 ~~~ console
 $ a.out --help
 Usage: a.out [OPTIONS] [apple...]
-  apple                red fruit
+  apple     red fruit
 
 Options:
   -o, --orange STRING  oranges
