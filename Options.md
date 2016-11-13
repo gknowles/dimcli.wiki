@@ -1,15 +1,15 @@
-Dim::Cli is used by declaring variables to receive arguments. Either via pointer
-to a predefined external variable or by implicitly creating the variable as 
-part of declaring it.
+Dim::Cli is used by declaring options to receive arguments. Either via pointer
+to a predefined external variable or by implicitly creating the variable when
+the option is declared. 
 
-Use cli.arg\<T>(names, defaultValue) to link argument names to a target 
-variable. It returns a proxy object that can be used like a pointer (* and ->) 
-to access the target directly.
+Use cli.opt\<T>(names, defaultValue) to link positional or named arguments to 
+an option. It returns a proxy object that can be used like a pointer (* and ->) 
+to access the value.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    auto & fruit = cli.arg<string>("fruit", "apple");
+    auto & fruit = cli.opt<string>("fruit", "apple");
     if (!cli.parse(cerr, argc, argv)) {
         return cli.exitCode();
     }
@@ -36,7 +36,7 @@ Does the orange have a worm? No!
 Add a description and change the value's name in the description:
 
 ~~~ cpp
-auto & fruit = cli.arg<string>("fruit", "apple")
+auto & fruit = cli.opt<string>("fruit", "apple")
     .desc("type of fruit")
     .valueDesc("FRUIT");
 ~~~
