@@ -15,11 +15,11 @@ Basics
 
 Advanced
 - [10 Special Arguments](Special Arguments)  
-- [11 Response Files](Response Files)  
-- [12 Optional Values](Optional Values)  
-- [13 Feature Switches](Feature Switches)  
-- [14 Parse Actions](Parse Actions)  
-- [15 Keep It Quiet](Keep It Quiet)  
+- [11 Optional Values](Optional Values)  
+- [12 Feature Switches](Feature Switches)  
+- [13 Parse Actions](Parse Actions)  
+- [14 Keep It Quiet](Keep It Quiet)  
+- [15 Response Files](Response Files)  
 
 Options and Modifiers
 - [16 Counting](Counting)  
