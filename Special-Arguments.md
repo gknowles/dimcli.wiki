@@ -2,4 +2,4 @@
 |------------|------------------------------------------------------------|
 | "-"        | Passed in as a positional argument.                        |
 | "--"       | Thrown away, but makes all remaining arguments positional  |
-| "@\<file>" | [Response file](Response Files) with additional arguments |
+| "@\<file>" | [Response file](Response Files) with additional arguments  |
