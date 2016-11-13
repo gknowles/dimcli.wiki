@@ -10,17 +10,17 @@ Basics
 - [05 Positional Arguments](Positional Arguments)  
 - [06 Flag Arguments](Flag Arguments)  
 - [07 Variadic Options](Variadic Options)  
-- [08 Version Option](Version Action)  
-- [09 Life After Parsing](Life After Parsing)  
+- [08 Life After Parsing](Life After Parsing)  
 
 Advanced
-- [10 Special Arguments](Special Arguments)  
-- [11 Optional Values](Optional Values)  
-- [12 Feature Switches](Feature Switches)  
-- [13 Parse Actions](Parse Actions)  
-- [14 Keep It Quiet](Keep It Quiet)  
-- [15 Response Files](Response Files)  
+- [09 Special Arguments](Special Arguments)  
+- [10 Optional Values](Optional Values)  
+- [11 Feature Switches](Feature Switches)  
+- [12 Parse Actions](Parse Actions)  
+- [13 Keep It Quiet](Keep It Quiet)  
+- [14 Response Files](Response Files)  
 
 Options and Modifiers
+- [15 Version Option](Version Action)  
 - [16 Counting](Counting)  
 - [17 Option Modifiers](Option Modifiers)  
