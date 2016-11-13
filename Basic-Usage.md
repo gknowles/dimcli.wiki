@@ -1,8 +1,8 @@
 After inspecting args cli.parse() returns false if it thinks the program 
 should exit, in which case cli.exitCode() is either EX_OK (0) or EX_USAGE (64) 
 for early exit (like --help) or bad arguments respectively. Otherwise the 
-command line was valid, arguments have been parsed to their variables, and 
-cli.exitCode() is EX_OK.
+command line was valid, arguments have been parsed, and cli.exitCode() is 
+EX_OK.
 
 ~~~ cpp
 #include "dim/cli.h"
