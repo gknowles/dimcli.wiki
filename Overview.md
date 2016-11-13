@@ -18,15 +18,14 @@ using namespace std;
 
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    auto & count = cli.arg<int>("c n count", 1).desc("times to say hello");
-    auto & name = cli.arg<string>("name", "Unknown").desc("who to greet");
+    auto & count = cli.opt<int>("c n count", 1).desc("times to say hello");
+    auto & name = cli.opt<string>("name", "Unknown").desc("who to greet");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     if (!name)
         cout << "Using the unknown name." << endl;
     for (unsigned i = 0; i < *count; ++i)
         cout << "Hello " << *name << "!" << endl;
-    return EX_OK;
 }
 ~~~
 
