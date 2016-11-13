@@ -1,7 +1,7 @@
 If you are using external variables you just access them directly after using 
 cli.parse() to populate them.
 
-If you use the proxy object returned from cli.arg\<T>() you can dereference it 
+If you use the proxy object returned from cli.opt\<T>() you can dereference it 
 like a smart pointer to get at the value. In addition, you can test whether 
 it was explicitly set, find the argument name that populated it, and get the 
 position in argv\[] it came from.
@@ -9,7 +9,7 @@ position in argv\[] it came from.
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    auto & name = cli.arg<string>("n name", "Unknown");
+    auto & name = cli.opt<string>("n name", "Unknown");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     if (!name) {
