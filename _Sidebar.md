@@ -21,9 +21,10 @@ Advanced
 - [14 Keep It Quiet](Keep It Quiet)  
 
 Options and Modifiers
-- [15 Version Option](Version Action)  
-- [16 Counting](Counting)  
-- [17 Option Modifiers](Option Modifiers)  
+- [15 Version Option](Version Option)  
+- [16 Help Option](Help Option)
+- [17 Counting](Counting)  
+- [18 Option Modifiers](Option Modifiers)  
 
 Help Text
-- [18 Option Groups](Option Groups)
+- [19 Option Groups](Option Groups)
