@@ -1,9 +1,9 @@
-Use cli.versionArg() to add simple --version processing.
+Use cli.versionOpt() to add simple --version processing.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    cli.versionArg("1.0");
+    cli.versionOpt("1.0");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     cout << "Hello world!" << endl;
