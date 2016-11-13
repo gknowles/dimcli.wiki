@@ -2,7 +2,7 @@
 [00 Home](Home)  
 [01 Terminology](Terminology)  
 [02 Basic Usage](Basic Usage)  
-[03 Arguments](Arguments)  
+[03 Options](Options)  
 [04 External Variables](External Variables)  
 [05 Argument Names](Argument Names)  
 [06 Positional Arguments](Positional Arguments)  
