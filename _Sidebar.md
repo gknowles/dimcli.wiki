@@ -1,6 +1,5 @@
 ## Contents
 [00 Home](Home)  
-[01 Terminology](Terminology)  
 [02 Basic Usage](Basic Usage)  
 [03 Options](Options)  
 [04 External Variables](External Variables)  
