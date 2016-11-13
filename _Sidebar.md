@@ -3,7 +3,7 @@
 [02 Basic Usage](Basic Usage)  
 [03 Options](Options)  
 [04 External Variables](External Variables)  
-[05 Argument Names](Argument Names)  
+[05 Option Names](Option Names)  
 [06 Positional Arguments](Positional Arguments)  
 [07 Flag Arguments](Flag Arguments)  
 [08 Variadic Arguments](Variadic Arguments)  
