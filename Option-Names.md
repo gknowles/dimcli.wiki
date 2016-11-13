@@ -14,7 +14,7 @@ and all names may have modifier flags:
 | Flag | Type   | Description                                                     |
 | :--: |--------|-----------------------------------------------------------------|
 | !    | prefix | for boolean values, when setting the value it is first inverted |
-| ?    | prefix | for non-boolean named arguments, makes the value [optional](Optional Values) |
+| ?    | prefix | for non-boolean named options, makes the value [optional](Optional Values) |
 | .    | suffix | for long names, suppresses the implicit "no-" version           |
 
 By default, long names for boolean values get a second "no-" version implicitly
@@ -25,9 +25,9 @@ For example:
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    cli.arg<string>("a apple [apple]").desc("apples are red");
-    cli.arg<bool>("!o orange apricot.").desc("oranges are orange");
-    cli.arg<string>("<pear>").desc("pears are yellow");
+    cli.opt<string>("a apple [apple]").desc("apples are red");
+    cli.opt<bool>("!o orange apricot.").desc("oranges are orange");
+    cli.opt<string>("<pear>").desc("pears are yellow");
     cli.parse(cerr, argc, argv);
     return EX_OK;
 }
@@ -49,15 +49,15 @@ Options:
   --help                      Show this message and exit.  
 ~~~
 
-When named arguments are added they replace any previous rule with the same 
-name, therefore these args declare '-n' an inverted bool:
+When named options are added they replace any previous rule with the same 
+name, therefore this option declares '-n' an inverted bool:
 
 ~~~ cpp
-cli.arg<bool>("n !n");
+cli.opt<bool>("n !n");
 ~~~
 But with these it becomes '-n STRING', a string:
 
 ~~~ cpp
-cli.arg<bool>("n !n");
-cli.arg<string>("n");
+cli.opt<bool>("n !n");
+cli.opt<string>("n");
 ~~~
