@@ -24,3 +24,6 @@ Options and Modifiers
 - [15 Version Option](Version Action)  
 - [16 Counting](Counting)  
 - [17 Option Modifiers](Option Modifiers)  
+
+Help Text
+- [18 Option Groups](Option Groups)
