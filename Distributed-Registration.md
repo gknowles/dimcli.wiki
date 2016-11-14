@@ -16,7 +16,7 @@ int main(int argc, char * argv[]) {
     cli.versionOpt("1.0");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
-    // do stuff that might call logMessage...
+    // do stuff that might call logMsg...
     return EX_OK;
 }
 ~~~
