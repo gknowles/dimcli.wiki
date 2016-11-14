@@ -15,16 +15,17 @@ Basics
 Advanced
 - [09 Special Arguments](Special Arguments)  
 - [10 Optional Values](Optional Values)  
-- [11 Feature Switches](Feature Switches)  
-- [12 Parse Actions](Parse Actions)  
+- [11 Parse Actions](Parse Actions)  
+- [12 Distributed Registration](Distributed Registration)
 - [13 Response Files](Response Files)  
 - [14 Keep It Quiet](Keep It Quiet)  
 
 Options and Modifiers
 - [15 Version Option](Version Option)  
 - [16 Help Option](Help Option)
-- [17 Counting](Counting)  
-- [18 Option Modifiers](Option Modifiers)  
+- [17 Feature Switches](Feature Switches)  
+- [18 Counting](Counting)  
+- [19 Option Modifiers](Option Modifiers)  
 
 Help Text
-- [19 Option Groups](Option Groups)
+- [20 Option Groups](Option Groups)
