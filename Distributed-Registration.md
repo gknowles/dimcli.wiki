@@ -23,12 +23,12 @@ int main(int argc, char * argv[]) {
 
 ~~~ cpp
 // log.cpp
-static Dim::Cli s_cli;
-static auto & s_failEarly = s_cli.opt<bool>("1").desc("Exit on first error");
+static Dim::Cli cli;
+static auto & failEarly = cli.opt<bool>("1").desc("Exit on first error");
 
 void logMsg(string & msg) {
     cerr << msg << endl;
-    if (*s_failEarly)
+    if (*failEarly)
         exit(EX_SOFTWARE);
 }
 ~~~
