@@ -28,4 +28,6 @@ Options and Modifiers
 - [19 Option Modifiers](Option Modifiers)  
 
 Help Text
-- [20 Option Groups](Option Groups)
+- [20 Page Layout](Page Layout)
+- [21 Option Groups](Option Groups)
+- [22 Going Your Own Way](Going Your Own Way)
