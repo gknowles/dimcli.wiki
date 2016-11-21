@@ -18,3 +18,4 @@ Within your help printer you can use help functions to do some of the work:
 - cli.writeUsage
 - cli.writePositionals
 - cli.writeOptions
+- cli.writeCommands
