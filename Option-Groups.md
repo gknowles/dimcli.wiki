@@ -1,7 +1,7 @@
 Option groups are used to collect related options together in the help text.
 In addition to name, groups have a title and sort key that determine section
-heading and the order groups are rendered. Groups are created when first 
-referenced, with the title and sort key equal to the name.
+heading and the order groups are rendered. Groups are created on reference, 
+with the title and sort key equal to the name.
 
 Additionally there are two predefined option groups:
 
@@ -19,7 +19,7 @@ has options. A group without a title is still separate from the previous group
 by a single blank line.
 
 To group options you either use opt.group() to set the group name or create
-the option from the group using grp.opt\<T>().
+the option using cli.opt\<T>() after changing the context with cli.group().
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
@@ -27,12 +27,12 @@ int main(int argc, char * argv[]) {
     cli.versionOpt("1.0");
     // move 1b into 'First' group after creation
     cli.opt<bool>("1b").group("First").desc("boolean 1b");
-    // get reference to 'First' group, update its key and add 1a directly to it
-    auto & g1 = cli.group("First").sortKey("a").title(
+    // set context to 'First' group, update its key and add 1a directly to it
+    cli.group("First").sortKey("a").title(
         "First has a really long title that wraps around to more than "
         "a single line, quite a lot of text for so few options"
     );
-    g1.opt<bool>("1a");
+    cli.opt<bool>("1a");
     // add 2a to 'Second'
     cli.group("Second").sortKey("b").opt<bool>("2a");
     cli.group("Third").sortKey("c").opt<bool>("3a");
