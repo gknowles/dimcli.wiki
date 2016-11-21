@@ -19,5 +19,5 @@ $ a.out --help
 usage: a.out [OPTIONS]
 
 Options:
-  --help     What you see is what you get.
+  --help    What you see is what you get.
 ~~~
