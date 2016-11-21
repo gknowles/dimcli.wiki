@@ -8,7 +8,7 @@ Additionally there are two predefined option groups:
 | Name | Sort | Title     | Desciption                                 |
 |------|------|-----------|--------------------------------------------|
 | ""   | ""   | "Options" | Default group options are created          |
-| "~"  | "~"  | ""        | Footer group with "--help" and "--version" |
+| "~"  | "~"  | ""        | Footer group, default location for "--help" and "--version" |
 
 In order to generate the help text the visible options are collected into 
 groups, the groups are sorted by sort key and the options within each group
