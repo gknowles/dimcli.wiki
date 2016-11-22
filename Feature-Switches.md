@@ -11,9 +11,8 @@ int main(int argc, char * argv[]) {
     string fruit;
     cli.opt(&fruit, "o orange", "orange").desc("oranges").flagValue();
     cli.opt(&fruit, "a", "apple").desc("red fruit").flagValue(true); 
-    if (!cli.parse(cerr, argc, argv)) {
+    if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
-    }
     cout << "Does the " << fruit << " have a worm? No!";
     return EX_OK;
 }
