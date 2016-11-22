@@ -16,7 +16,7 @@ Advanced
 - [09 Special Arguments](Special Arguments)  
 - [10 Optional Values](Optional Values)  
 - [11 Parse Actions](Parse Actions)  
-- [12 Distributed Registration](Distributed Registration)
+- [12 Multiple Source Files](Multiple Source Files)
 - [13 Subcommands](Subcommands)
 - [14 Response Files](Response Files)  
 - [15 Keep It Quiet](Keep It Quiet)  
