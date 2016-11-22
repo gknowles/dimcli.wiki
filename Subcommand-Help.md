@@ -1,4 +1,5 @@
-There is no default help subcommand, but you can make a basic one very simply.
+There is no default help subcommand, but you can make a basic one without much
+trouble.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
@@ -9,6 +10,9 @@ int main(int argc, char * argv[]) {
 	cli.action([&cmd](auto & cli) {
 		return cli.writeHelp(cout, {}, *cmd);
 	});
+	if (!cli.parse(argc, argv))
+		return cli.exitCode();
+	return cli.run();
 }
 ~~~
 
