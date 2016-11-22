@@ -21,9 +21,8 @@ int main(int argc, char * argv[]) {
     vector<string> oranges;
     cli.optVec(&oranges, "o orange").desc("oranges");
     auto & apples = cli.optVec<string>("[apple]").desc("red fruit");
-    if (!cli.parse(cerr, argc, argv)) {
+    if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
-    }
     cout << "Comparing (" << *apples << ") and (" << *oranges << ").";
     return EX_OK;
 }
