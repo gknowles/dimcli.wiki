@@ -17,17 +17,18 @@ Advanced
 - [10 Optional Values](Optional Values)  
 - [11 Parse Actions](Parse Actions)  
 - [12 Distributed Registration](Distributed Registration)
-- [13 Response Files](Response Files)  
-- [14 Keep It Quiet](Keep It Quiet)  
+- [13 Subcommands](Subcommands)
+- [14 Response Files](Response Files)  
+- [15 Keep It Quiet](Keep It Quiet)  
 
 Options and Modifiers
-- [15 Version Option](Version Option)  
-- [16 Help Option](Help Option)
-- [17 Feature Switches](Feature Switches)  
-- [18 Counting](Counting)  
-- [19 Option Modifiers](Option Modifiers)  
+- [16 Version Option](Version Option)  
+- [17 Help Option](Help Option)
+- [18 Feature Switches](Feature Switches)  
+- [19 Counting](Counting)  
+- [20 Option Modifiers](Option Modifiers)  
 
 Help Text
-- [20 Page Layout](Page Layout)
-- [21 Option Groups](Option Groups)
-- [22 Going Your Own Way](Going Your Own Way)
+- [21 Page Layout](Page Layout)
+- [22 Option Groups](Option Groups)
+- [23 Going Your Own Way](Going Your Own Way)
