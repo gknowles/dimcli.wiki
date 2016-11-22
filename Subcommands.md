@@ -12,8 +12,6 @@ context of that command. Since the top level doesn't process positionals when
 commands are present, it will assert in debug builds and ignore them in 
 release if positionals are present.
 
-In the commands list, the cli.desc() up to the first '.' is used.
-
 ~~~ cpp
 static auto & yell = Dim::Cli().opt<bool>("yell").desc("Say it loud.");
 static auto & color = Dim::Cli().opt<string>("color", "red")
@@ -72,15 +70,6 @@ Commands:
   apple     Show apple.
   orange    Show orange.
 
-$ a.out apple --help
-usage: a.out apple [OPTIONS]
-Show apple. No other fruit.
-
-Options:
-  --color=STRING  Change color of the apple.
-
-  --help          Show this message and exit.
-
 $ a.out apple
 It's a red apple.
 $ a.out apple --color=yellow
@@ -89,4 +78,18 @@ $ a.out orange
 It's an orange.
 $ a.out --yell orange
 It's an orange!!!
+~~~
+
+In the commands list, the cli.desc() is only used up to the first period, but 
+in command specific page you see the whole thing:
+
+~~~ console
+$ a.out apple --help
+usage: a.out apple [OPTIONS]
+Show apple. No other fruit.
+
+Options:
+  --color=STRING  Change color of the apple.
+
+  --help          Show this message and exit.
 ~~~
