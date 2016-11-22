@@ -10,9 +10,8 @@ to access the value.
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     auto & fruit = cli.opt<string>("fruit", "apple");
-    if (!cli.parse(cerr, argc, argv)) {
+    if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
-    }
     cout << "Does the " << *fruit << " have a worm? No!";
     return EX_OK;
 }
