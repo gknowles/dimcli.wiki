@@ -1,0 +1,92 @@
+Git style subcommands are created by either cli.command("cmd"), which changes
+the cli objects context to the command, or with opt.command("cmd"), which 
+changes the command the option is for. The cli object can than be used to set 
+the desciption, footer, add options, etc for the command. Exactly the same as 
+when working with a simple command line. If you pass in an empty string to 
+cli.command() or opt.command() it represents the top level processing that 
+takes place before a command has been found.
+
+Options are processed on the top level up to the first positional. The first 
+positional is the command, and the rest of the arguments are processed in the 
+context of that command. Since the top level doesn't process positionals when 
+commands are present, it will assert in debug builds and ignore them in 
+release if positionals are present.
+
+In the commands list, the cli.desc() up to the first '.' is used.
+
+~~~ cpp
+static auto & yell = Dim::Cli().opt<bool>("yell").desc("Say it loud.");
+static auto & color = Dim::Cli().opt<string>("color", "red")
+    .command("apple")
+    .desc("Change color of the apple.");
+
+int apple(Dim::Cli & cli) {
+    cout << "It's a " << *color << " apple" << (*yell ? "!!!" : ".");
+    return EX_OK;
+}
+
+int orange(Dim::Cli & cli) {
+    cout << "It's an orange" << (*yell ? "!!!" : ".");
+    return EX_OK;
+}
+
+int main(int argc, char * argv[]) {
+    Dim::Cli cli;
+    cli.command("apple").desc("Show apple\n").action(apple);
+    cli.command("orange").desc("Show orange\n").action(orange);
+    if (!cli.parse(cerr, argc, argv))
+        return cli.exitCode();
+    return cli.run();
+}
+~~~
+
+The same thing could also be done with external variables:
+
+~~~ cpp
+static bool yell;
+static string color;
+...
+
+int main(int argc, char * argv[]) {
+	Dim::Cli cli;
+    cli.opt(&yell, "yell").desc("Say it loud.");
+	cli.opt(&color, "color", "red").command("apple")
+	    .desc("Change color of the apple.");
+	...
+~~~
+
+The end result from the console:
+
+~~~ console
+$ a.out
+No command given.
+$ a.out --help
+usage: a.out [OPTIONS] command [args...]
+
+Options:
+  --yell    Say it loud.
+
+  --help    Show this message and exit.
+
+Commands:
+  apple     Show apple
+  orange    Show orange
+
+$ a.out apple --help
+usage: a.out apple [OPTIONS]
+Show apple
+
+Options:
+  --color=STRING  Change color of the apple.
+
+  --help          Show this message and exit.
+
+$ a.out apple
+It's a red apple.
+$ a.out apple --color=yellow
+It's a yellow apple.
+$ a.out orange
+It's an orange.
+$ a.out --yell orange
+It's an orange!!!
+~~~
