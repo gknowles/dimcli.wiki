@@ -32,8 +32,8 @@ int orange(Dim::Cli & cli) {
 
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    cli.command("apple").desc("Show apple\n").action(apple);
-    cli.command("orange").desc("Show orange\n").action(orange);
+    cli.command("apple").desc("Show apple. No other fruit.\n").action(apple);
+    cli.command("orange").desc("Show orange.\n").action(orange);
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     return cli.run();
@@ -69,12 +69,12 @@ Options:
   --help    Show this message and exit.
 
 Commands:
-  apple     Show apple
-  orange    Show orange
+  apple     Show apple.
+  orange    Show orange.
 
 $ a.out apple --help
 usage: a.out apple [OPTIONS]
-Show apple
+Show apple. No other fruit.
 
 Options:
   --color=STRING  Change color of the apple.
