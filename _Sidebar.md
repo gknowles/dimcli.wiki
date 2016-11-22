@@ -32,3 +32,4 @@ Help Text
 - [21 Page Layout](Page Layout)
 - [22 Option Groups](Option Groups)
 - [23 Going Your Own Way](Going Your Own Way)
+- [24 Subcommand Help](Subcommand Help)
