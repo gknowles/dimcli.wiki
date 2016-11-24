@@ -25,6 +25,7 @@ Options and Modifiers
 - [Version Option](Version Option)  
 - [Help Option](Help Option)
 - [Feature Switches](Feature Switches)  
+- [Choice Options](Choice Options)
 - [Range and Clamp](Range and Clamp)
 - [Counting](Counting)  
 - [Option Modifiers](Option Modifiers)  
