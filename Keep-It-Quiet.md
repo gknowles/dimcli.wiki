@@ -5,4 +5,4 @@ interact with the console. Simple steps to avoid parse() doing console IO:
 2. Add your own "help" argument to override the default, you can still 
 turn around and call cli.writeHelp(ostream&) if desired.
 3. Use the two argument version of cli.parse() and get the error message from
-cli.errMsg() if it fails.
+cli.errMsg() and cli.errDetail() if it fails.
