@@ -15,12 +15,13 @@ Is version 1.0 ready to ship?
 ~~~ console
 $ a.out --help
 usage: a.out [OPTIONS]
+
 Options:
   --help     Show this message and exit.
   --version  Show version and exit.  
 
 $ a.out --version
-a version 1.0
+a.out version 1.0
 $ a.out
 Hello world!
 ~~~
