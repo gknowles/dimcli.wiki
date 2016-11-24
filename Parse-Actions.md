@@ -26,7 +26,7 @@ int main(int argc, char * argv[]) {
     Dim::Cli cli;
     auto & sum = cli.opt<int>("n number", 1)
         .desc("numbers to multiply")
-        .action([](auto & cli, auto & opt, const string & val) {
+        .parse([](auto & cli, auto & opt, const string & val) {
             int tmp = *opt; // save the old value
             if (!opt.parseValue(val)) // parse the new value into opt
                 return cli.badUsage("Bad '" + opt.from() + "' value: " + val);
