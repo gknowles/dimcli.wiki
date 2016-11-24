@@ -42,10 +42,10 @@ Options:
 $ a.out
 Wait
 $ a.out --streetlight
-a.out: Option requires value: --streetlight
+Error: Option requires value: --streetlight
 $ a.out --streetlight=purple
-a.out: Invalid "--streetlight" value: purple
-a.out: Must be "green", "red", or "yellow"
+Error: Invalid "--streetlight" value: purple
+Error: Must be "green", "red", or "yellow"
 $ a.out --streetlight=green
 Go!
 ~~~
