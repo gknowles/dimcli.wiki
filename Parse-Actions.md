@@ -54,5 +54,5 @@ The product is: 1
 $ a.out -n3 -n2
 The product is: 6
 $ a.out -nx
-a.out: Invalid '-n' value: x
+Error: Invalid '-n' value: x
 ~~~
