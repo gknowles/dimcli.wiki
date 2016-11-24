@@ -57,7 +57,7 @@ The end result from the console:
 
 ~~~ console
 $ a.out
-No command given.
+a.out: No command given.
 $ a.out --help
 usage: a.out [OPTIONS] command [args...]
 
