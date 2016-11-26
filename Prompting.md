@@ -21,9 +21,9 @@ $ a.out
 Cookies: 3
 There are 3 cookies.
 ~~~
-The first option name is also used in errors where there no name is available
-from the command line, such as from a prompt. The following fails because 
-"nine" isn't an int.
+The first option name is also used in errors where no name is available from 
+the command line, such as when the value is from a prompt. The following 
+fails because "nine" isn't an int.
 
 ~~~ console
 $ a.out
