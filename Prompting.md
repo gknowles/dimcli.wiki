@@ -32,8 +32,8 @@ Error: Invalid '--cookies' value: nine
 You can change the prompt to something more appropriate:
 
 ~~~ cpp
-    auto & cookies = cli.opt<int>("cookies c")
-        .prompt("How many cookies did you buy?");
+auto & cookies = cli.opt<int>("cookies c")
+    .prompt("How many cookies did you buy?");
 ~~~
 Which gives you:
 
