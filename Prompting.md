@@ -22,7 +22,8 @@ Cookies: 3
 There are 3 cookies.
 ~~~
 The first option name is also used in errors where there no name is available
-from the command line, such as from a prompt: 
+from the command line, such as from a prompt. The following fails because 
+"nine" isn't an int.
 
 ~~~ console
 $ a.out
