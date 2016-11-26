@@ -28,6 +28,7 @@ Options and Modifiers
 - [Choice Options](Choice Options)
 - [Range and Clamp](Range and Clamp)
 - [Counting](Counting)  
+- [Prompting](Prompting)
 - [Option Modifiers](Option Modifiers)  
 
 Help Text
