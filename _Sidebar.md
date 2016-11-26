@@ -29,6 +29,7 @@ Options and Modifiers
 - [Range and Clamp](Range and Clamp)
 - [Counting](Counting)  
 - [Prompting](Prompting)
+- [Password Prompting](Password Prompting)
 - [Option Modifiers](Option Modifiers)  
 
 Help Text
