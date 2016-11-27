@@ -16,6 +16,8 @@ Advanced
 - [Special Arguments](Special Arguments)  
 - [Optional Values](Optional Values)  
 - [Parse Actions](Parse Actions)  
+- [Check Actions](Check Actions)
+- [After Actions](After Actions)
 - [Multiple Source Files](Multiple Source Files)
 - [Subcommands](Subcommands)
 - [Response Files](Response Files)  
