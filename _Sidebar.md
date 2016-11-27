@@ -31,7 +31,6 @@ Options and Modifiers
 - [Prompting](Prompting)
 - [Password Prompting](Password Prompting)
 - [Confirm Option](Confirm Option)
-- [Option Modifiers](Option Modifiers)  
 
 Help Text
 - [Page Layout](Page Layout)
