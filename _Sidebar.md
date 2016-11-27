@@ -30,6 +30,7 @@ Options and Modifiers
 - [Counting](Counting)  
 - [Prompting](Prompting)
 - [Password Prompting](Password Prompting)
+- [Confirm Option](Confirm Option)
 - [Option Modifiers](Option Modifiers)  
 
 Help Text
