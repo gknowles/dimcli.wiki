@@ -6,13 +6,13 @@ C++ command line implementation toolkit for kids of all ages.
   - copyable
   - assignable from std::string or has an istream extraction operator
 - help page generation
+- works with exceptions and RTTI disabled
 
 How does it feel?
 
 ~~~ cpp
 #include "dim/cli.h"
 #include <iostream>
-#include <sysexits.h>
 using namespace std;
 
 int main(int argc, char * argv[]) {
@@ -25,6 +25,7 @@ int main(int argc, char * argv[]) {
         cout << "Using the unknown name." << endl;
     for (unsigned i = 0; i < *count; ++i)
         cout << "Hello " << *name << "!" << endl;
+    return 0;
 }
 ~~~
 
