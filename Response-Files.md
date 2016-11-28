@@ -54,7 +54,7 @@ $ a.out @rsp/one.rsp
 Words: one two three
 ~~~
 
-Recursive response files are an error.
+Recursive response files will fail, don't worry!
 ~~~ console
 $ echo "@one.rsp" >one.rsp
 $ a.out @one.rsp
