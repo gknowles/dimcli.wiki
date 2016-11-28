@@ -7,7 +7,7 @@ EX_OK.
 ~~~ cpp
 #include "dim/cli.h"
 #include <iostream>
-#include <sysexits.h> // for the (optional) unix exit code macros (EX_*)
+#include <sysexits.h> // if you want the unix exit code macros (EX_*)
 using namespace std;
 
 int main(int argc, char * argv[]) {
