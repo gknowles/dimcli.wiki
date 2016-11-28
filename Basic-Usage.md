@@ -7,7 +7,7 @@ EX_OK.
 ~~~ cpp
 #include "dim/cli.h"
 #include <iostream>
-#include <sysexits.h>
+#include <sysexits.h> // for the (optional) unix exit code macros (EX_*)
 using namespace std;
 
 int main(int argc, char * argv[]) {
@@ -34,5 +34,5 @@ Does the apple have a worm? No!
 
 The EX_* constants (along with standard values) are in sysexits.h on most 
 unixes, althrough it may not be in any standard. Equivalent enum values
-Dim::kExitOk and Dim::kExitUsage are defined, which can be useful on Windows
-where \<sysexits.h> doesn't exist.
+Dim::kExitOk (0) and Dim::kExitUsage (64) are defined, which can be useful on 
+Windows where \<sysexits.h> doesn't exist.
