@@ -28,8 +28,7 @@ int main(int argc, char * argv[]) {
     return 0;
 }
 ~~~
-
-What it looks like when run: 
+What that does when run: 
 
 ~~~ console
 $ a.out --help
