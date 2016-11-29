@@ -1,5 +1,5 @@
-You can specify an environment variable that will add arguments to the 
-command line. 
+You can specify an environment variable that will have its contents 
+prepended to the command line. 
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
