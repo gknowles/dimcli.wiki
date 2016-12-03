@@ -3,7 +3,7 @@ prepended to the command line.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & words = cli.optVec<string>("[words]");
     cli.envOpts("AOUT_OPTS");
     if (!cli.parse(cerr, argc, argv))
