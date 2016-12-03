@@ -5,7 +5,7 @@ of the standard functions.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     cli.helpOpt().desc("What you see is what you get.");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
