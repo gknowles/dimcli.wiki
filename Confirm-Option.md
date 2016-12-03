@@ -5,7 +5,7 @@ and causes cli.parse() to return false.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     cli.confirmOpt();
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
