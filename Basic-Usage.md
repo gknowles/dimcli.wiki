@@ -5,13 +5,13 @@ command line was valid, arguments have been parsed, and cli.exitCode() is
 EX_OK.
 
 ~~~ cpp
-#include "dim/cli.h"
+#include "dimcli/cli.h"
 #include <iostream>
 #include <sysexits.h> // if you want the unix exit code macros (EX_*)
 using namespace std;
 
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     cout << "Does the apple have a worm? No!";
