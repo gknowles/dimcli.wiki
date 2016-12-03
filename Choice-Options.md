@@ -10,7 +10,7 @@ non-boolean option setting its variable to one of multiple values.
 enum class State { go, wait, stop };
 
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & state = cli.opt<State>("streetlight", State::wait)
         .desc("Color of street light.").valueDesc("COLOR")
         .choice(State::go, "green", "Means go!")
