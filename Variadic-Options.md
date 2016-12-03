@@ -17,7 +17,7 @@ ostream & operator<< (ostream & os, const vector<T> & v) {
 }
 
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     vector<string> oranges;
     cli.optVec(&oranges, "o orange").desc("oranges");
     auto & apples = cli.optVec<string>("[apple]").desc("red fruit");
