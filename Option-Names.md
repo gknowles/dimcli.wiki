@@ -24,7 +24,7 @@ For example:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     cli.opt<string>("a apple [apple]").desc("apples are red");
     cli.opt<bool>("!o orange apricot.").desc("oranges are orange");
     cli.opt<string>("<pear>").desc("pears are yellow");
