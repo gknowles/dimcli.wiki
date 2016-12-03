@@ -3,7 +3,7 @@ trouble.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-	Dim::Cli cli;
+	dimcli::Cli cli;
 	cli.command("help");
 	cli.desc("This is how you get help. There could be more details.")
 	auto & cmd = cli.opt<string>("[command]").desc("Command to explain.");
