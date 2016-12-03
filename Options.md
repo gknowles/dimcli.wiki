@@ -1,6 +1,6 @@
-Dim::Cli is used by declaring options to receive arguments. Either via pointer
-to a predefined external variable or by implicitly creating the variable when
-the option is declared. 
+dimcli::Cli is used by declaring options to receive arguments. Either via 
+pointer to a predefined external variable or by implicitly creating the 
+variable when the option is declared. 
 
 Use cli.opt\<T>(names, defaultValue) to link positional or named arguments to 
 an option. It returns a proxy object that can be used like a pointer (* and ->) 
@@ -8,7 +8,7 @@ to access the value.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & fruit = cli.opt<string>("fruit", "apple");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
