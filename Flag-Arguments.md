@@ -11,7 +11,7 @@ ways:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & shout = cli.opt<bool>("shout !whisper").desc("I can't hear you!");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
