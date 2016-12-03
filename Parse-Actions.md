@@ -5,8 +5,7 @@ a non-crazy --version use [opt.versionOpt()](Version Option)).
 
 Parsing actions are attached to options and get invoked when a value becomes 
 available for it. Any std::function compatible object that accepts references 
-to cli, option, and source string as parameters can be used. The function 
-should:
+to cli, opt, and string as parameters can be used. The function should:
 
 - Parse the source string and use the result to set the option value (or 
   push back the additional value for vector arguments).
@@ -16,6 +15,7 @@ should:
 
 Other things to keep in mind:
 
+- Options only have one parse action, changing it *replaces* the default.
 - You can use opt.from() and opt.pos() to get the argument name that the value 
   was attached to on the command line and its position in argv\[].
 - For bool options the source value string will always be either "0" or "1".
@@ -23,7 +23,7 @@ Other things to keep in mind:
 Here's an action that multiples multiple values together:
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & sum = cli.opt<int>("n number", 1)
         .desc("numbers to multiply")
         .parse([](auto & cli, auto & opt, const string & val) {
