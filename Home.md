@@ -6,17 +6,17 @@ C++ command line implementation toolkit for kids of all ages.
   - copyable
   - assignable from std::string or has an istream extraction operator
 - help page generation
-- works with exceptions and RTTI disabled
+- works with (or without) exceptions and RTTI disabled
 
 How does it feel?
 
 ~~~ cpp
-#include "dim/cli.h"
+#include "dimcli/cli.h"
 #include <iostream>
 using namespace std;
 
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & count = cli.opt<int>("c n count", 1).desc("times to say hello");
     auto & name = cli.opt<string>("name", "Unknown").desc("who to greet");
     if (!cli.parse(cerr, argc, argv))
