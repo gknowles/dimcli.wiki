@@ -4,7 +4,7 @@ be equal to the nearest of the two edges.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & count = cli.opt<int>("<count>").clamp(1, 10);
     auto & letter = cli.opt<char>("<letter>").range('a','z');
     if (!cli.parse(cerr, argc, argv))
