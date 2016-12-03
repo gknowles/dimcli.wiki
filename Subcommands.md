@@ -13,23 +13,23 @@ commands are present, it will assert in debug builds and ignore them in
 release if positionals are present.
 
 ~~~ cpp
-static auto & yell = Dim::Cli().opt<bool>("yell").desc("Say it loud.");
-static auto & color = Dim::Cli().opt<string>("color", "red")
+static auto & yell = dimcli::Cli().opt<bool>("yell").desc("Say it loud.");
+static auto & color = dimcli::Cli().opt<string>("color", "red")
     .command("apple")
     .desc("Change color of the apple.");
 
-int apple(Dim::Cli & cli) {
+int apple(dimcli::Cli & cli) {
     cout << "It's a " << *color << " apple" << (*yell ? "!!!" : ".");
     return EX_OK;
 }
 
-int orange(Dim::Cli & cli) {
+int orange(dimcli::Cli & cli) {
     cout << "It's an orange" << (*yell ? "!!!" : ".");
     return EX_OK;
 }
 
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     cli.command("apple").desc("Show apple. No other fruit.\n").action(apple);
     cli.command("orange").desc("Show orange.\n").action(orange);
     if (!cli.parse(cerr, argc, argv))
@@ -46,7 +46,7 @@ static string color;
 ...
 
 int main(int argc, char * argv[]) {
-	Dim::Cli cli;
+	dimcli::Cli cli;
     cli.opt(&yell, "yell").desc("Say it loud.");
 	cli.opt(&color, "color", "red").command("apple")
 	    .desc("Change color of the apple.");
