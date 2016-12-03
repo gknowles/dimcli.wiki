@@ -23,7 +23,7 @@ the option using cli.opt\<T>() after changing the context with cli.group().
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     cli.versionOpt("1.0");
     // move 1b into 'First' group after creation
     cli.opt<bool>("1b").group("First").desc("boolean 1b");
