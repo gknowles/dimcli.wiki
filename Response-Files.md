@@ -6,7 +6,7 @@ What you write:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & words = cli.optVec<string>("[words]").desc("Things you say.");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
