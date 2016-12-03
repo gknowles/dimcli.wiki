@@ -1,11 +1,11 @@
-In very rare circumstances, it is interesting to use repetition to increase
-an integer. There is no special handling for it, but counting can be done
+In very rare circumstances, it might be useful to use repetition to increase 
+an integer. There is no special handling for it, but counting can be done 
 easily enough with a vector. This can be used for verbosity flags, for 
 instance:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    Dim::Cli cli;
+    dimcli::Cli cli;
     auto & v = cli.optVec<bool>("v verbose");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
