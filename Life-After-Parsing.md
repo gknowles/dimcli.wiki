@@ -8,7 +8,7 @@ position in argv\[] it came from.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & name = cli.opt<string>("n name", "Unknown");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
