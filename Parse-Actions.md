@@ -23,7 +23,7 @@ Other things to keep in mind:
 Here's an action that multiples multiple values together:
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & sum = cli.opt<int>("n number", 1)
         .desc("numbers to multiply")
         .parse([](auto & cli, auto & opt, const string & val) {
