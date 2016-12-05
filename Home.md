@@ -1,4 +1,4 @@
-C++ command line implementation toolkit for kids of all ages.
+C++ command line parser toolkit for kids of all ages.
 
 - parses directly to supplied (or implicitly created) variables
 - supports parsing to any type that is:
@@ -16,7 +16,7 @@ How does it feel?
 using namespace std;
 
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & count = cli.opt<int>("c n count", 1).desc("times to say hello");
     auto & name = cli.opt<string>("name", "Unknown").desc("who to greet");
     if (!cli.parse(cerr, argc, argv))
