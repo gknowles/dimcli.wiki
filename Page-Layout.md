@@ -16,7 +16,7 @@ Within text, consecutive spaces are collapsed and words are wrapped at 80
 columns. Newlines should be reserved for paragraph breaks.
 
 ~~~ cpp
-dimcli::Cli cli;
+Dim::Cli cli;
 cli.header("Heading before usage");
 cli.desc("Desciption of what the command does, including any general "
     "discussion of the various aspects of its use.");
