@@ -2,7 +2,7 @@ Options don't have to be defined all in one source file, separate source
 files can each define options of interest to that file and get them populated
 when the command line is processed.
 
-When you instanticate dimcli::Cli you're creating a handle to the globally 
+When you instanticate Dim::Cli you're creating a handle to the globally 
 shared configuration. So multiple translation units can each create one and
 use it to update the shared configuration.
 
@@ -12,7 +12,7 @@ option while main.cpp registers "--version":
 ~~~ cpp
 // main.cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     cli.versionOpt("1.0");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
@@ -23,7 +23,7 @@ int main(int argc, char * argv[]) {
 
 ~~~ cpp
 // log.cpp
-static dimcli::Cli cli;
+static Dim::Cli cli;
 static auto & failEarly = cli.opt<bool>("1").desc("Exit on first error");
 
 void logMsg(string & msg) {
@@ -44,8 +44,8 @@ Options:
   --version  Show version and exit.
 ~~~
 
-#### dimcli::CliLocal
-Although it was created for testing you can also use dimcli::CliLocal, a 
+#### Dim::CliLocal
+Although it was created for testing you can also use Dim::CliLocal, a 
 completely self-contained parser, if you need to redefine options, have 
 results from multiple parses at once, or otherwise need to avoid the shared 
 configuration.
