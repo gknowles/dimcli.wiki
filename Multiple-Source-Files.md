@@ -1,51 +1,95 @@
-Options don't have to be defined all in one source file, separate source 
-files can each define options of interest to that file and get them populated
-when the command line is processed.
+Git style subcommands are created by either cli.command("cmd"), which changes
+the cli objects context to the command, or with opt.command("cmd"), which 
+changes the command the option is for. The cli object can than be used to set 
+the desciption, footer, add options, etc for the command. Exactly the same as 
+when working with a simple command line. If you pass in an empty string to 
+cli.command() or opt.command() it represents the top level processing that 
+takes place before a command has been found.
 
-When you instanticate Dim::Cli you're creating a handle to the globally 
-shared configuration. So multiple translation units can each create one and
-use it to update the shared configuration.
-
-The following example has a logMsg function in log.cpp with its own "-1" 
-option while main.cpp registers "--version":
+Options are processed on the top level up to the first positional. The first 
+positional is the command, and the rest of the arguments are processed in the 
+context of that command. Since the top level doesn't process positionals when 
+commands are present, it will assert in debug builds and ignore them in 
+release if positionals are present.
 
 ~~~ cpp
-// main.cpp
-int main(int argc, char * argv[]) {
-    Dim::Cli cli;
-    cli.versionOpt("1.0");
-    if (!cli.parse(cerr, argc, argv))
-        return cli.exitCode();
-    // do stuff that might call logMsg...
+static auto & yell = Dim::Cli().opt<bool>("yell").desc("Say it loud.");
+static auto & color = Dim::Cli().opt<string>("color", "red")
+    .command("apple")
+    .desc("Change color of the apple.");
+
+int apple(Dim::Cli & cli) {
+    cout << "It's a " << *color << " apple" << (*yell ? "!!!" : ".");
     return EX_OK;
 }
-~~~
 
-~~~ cpp
-// log.cpp
-static Dim::Cli cli;
-static auto & failEarly = cli.opt<bool>("1").desc("Exit on first error");
+int orange(Dim::Cli & cli) {
+    cout << "It's an orange" << (*yell ? "!!!" : ".");
+    return EX_OK;
+}
 
-void logMsg(string & msg) {
-    cerr << msg << endl;
-    if (*failEarly)
-        exit(EX_SOFTWARE);
+int main(int argc, char * argv[]) {
+    Dim::Cli cli;
+    cli.command("apple").desc("Show apple. No other fruit.\n").action(apple);
+    cli.command("orange").desc("Show orange.\n").action(orange);
+    if (!cli.parse(cerr, argc, argv))
+        return cli.exitCode();
+    return cli.run();
 }
 ~~~
 
-~~~ console
-$ a.out --help
-Usage: a.out [OPTIONS]
+The same thing could also be done with external variables:
 
-Options:
-  -1         Exit on first error
+~~~ cpp
+static bool yell;
+static string color;
+...
 
-  --help     Show this message and exit.
-  --version  Show version and exit.
+int main(int argc, char * argv[]) {
+	Dim::Cli cli;
+    cli.opt(&yell, "yell").desc("Say it loud.");
+	cli.opt(&color, "color", "red").command("apple")
+	    .desc("Change color of the apple.");
+	...
 ~~~
 
-#### Dim::CliLocal
-Although it was created for testing you can also use Dim::CliLocal, a 
-completely self-contained parser, if you need to redefine options, have 
-results from multiple parses at once, or otherwise need to avoid the shared 
-configuration.
+The end result from the console:
+
+~~~ console
+$ a.out
+Error: No command given.
+$ a.out --help
+usage: a.out [OPTIONS] command [args...]
+
+Options:
+  --yell    Say it loud.
+
+  --help    Show this message and exit.
+
+Commands:
+  apple     Show apple.
+  orange    Show orange.
+
+$ a.out apple
+It's a red apple.
+$ a.out apple --color=yellow
+It's a yellow apple.
+$ a.out orange
+It's an orange.
+$ a.out --yell orange
+It's an orange!!!
+~~~
+
+In the commands list, the cli.desc() is only used up to the first period, but 
+in command specific page you see the whole thing:
+
+~~~ console
+$ a.out apple --help
+usage: a.out apple [OPTIONS]
+Show apple. No other fruit.
+
+Options:
+  --color=STRING  Change color of the apple.
+
+  --help          Show this message and exit.
+~~~
