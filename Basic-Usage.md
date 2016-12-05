@@ -11,7 +11,7 @@ EX_OK.
 using namespace std;
 
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     cout << "Does the apple have a worm? No!";
