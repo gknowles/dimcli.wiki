@@ -3,7 +3,7 @@ the command line.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & cookies = cli.opt<int>("cookies c").prompt();
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
