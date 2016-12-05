@@ -8,7 +8,7 @@ a prompt also has some behaviors that are controlled by flags.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & pass = cli.opt<string>("password")
         .prompt(cli.kPromptHide | cli.kPromptConfirm);
     if (!cli.parse(cerr, argc, argv))
