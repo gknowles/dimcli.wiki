@@ -7,7 +7,7 @@ For example:
 ~~~ cpp
 int main(int argc, char * argv[]) {
     bool worm;
-    dimcli::Cli cli;
+    Dim::Cli cli;
     cli.opt(&worm, "w worm").desc("make it icky");
     auto & fruit = cli.opt<string>("fruit", "apple").desc("type of fruit");
     if (!cli.parse(cerr, argc, argv))
