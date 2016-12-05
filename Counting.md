@@ -5,7 +5,7 @@ instance:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-    dimcli::Cli cli;
+    Dim::Cli cli;
     auto & v = cli.optVec<bool>("v verbose");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
