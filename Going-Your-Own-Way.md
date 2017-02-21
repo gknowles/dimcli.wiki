@@ -2,7 +2,7 @@ If generated help doesn't work for you, you can override the builtin help
 option with your own.
 
 ~~~ cpp
-auto & help = cli.opt<bool>("help");
+auto & help = cli.opt<bool>("help"); // or maybe "help." to suppress --no-help
 if (!cli.parse(cerr, argv, argc))
     return cli.exitCode();
 if (*help)
