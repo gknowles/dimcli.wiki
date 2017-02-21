@@ -1,6 +1,8 @@
 There is no default help subcommand, but you can make a basic one without much
 trouble.
 
+One way to do it:
+
 ~~~ cpp
 int main(int argc, char * argv[]) {
 	Dim::Cli cli;
@@ -8,13 +10,15 @@ int main(int argc, char * argv[]) {
 	cli.desc("This is how you get help. There could be more details.")
 	auto & cmd = cli.opt<string>("[command]").desc("Command to explain.");
 	cli.action([&cmd](auto & cli) {
-		return cli.writeHelp(cout, {}, *cmd);
+		return cli.printHelp(cout, {}, *cmd);
 	});
 	if (!cli.parse(argc, argv))
 		return cli.exitCode();
 	return cli.run();
 }
 ~~~
+
+And what you get:
 
 ~~~ console
 $ a.out --help
