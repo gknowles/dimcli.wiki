@@ -12,10 +12,11 @@ if (*help)
 This works because the last definition for named options overrides any 
 previous ones.
 
-Within your help printer you can use help functions to do some of the work:
+Within your help printer you can use the existing functions to do some of the 
+work:
 
-- cli.writeHelp
-- cli.writeUsage / cli.writeUsageEx
-- cli.writePositionals
-- cli.writeOptions
-- cli.writeCommands
+- cli.printHelp
+- cli.printUsage / cli.printUsageEx
+- cli.printPositionals
+- cli.printOptions
+- cli.printCommands
