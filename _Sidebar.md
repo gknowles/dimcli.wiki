@@ -9,7 +9,7 @@ Basics
 - [Option Names](Option Names)  
 - [Positional Arguments](Positional Arguments)  
 - [Flag Arguments](Flag Arguments)  
-- [Variadic Options](Variadic Options)  
+- [Vector Options](Vector Options)  
 - [Life After Parsing](Life After Parsing)  
 
 Advanced
