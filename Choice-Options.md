@@ -34,7 +34,7 @@ usage: a.out [OPTIONS]
 Options:
   --streetlight=COLOR  Color of street light.
       green   Means go!
-      yellow  Means wait, even if you're late.
+      yellow  Means wait, even if you're late. (default)
       red     Means stop.
 
   --help               Show this message and exit.
