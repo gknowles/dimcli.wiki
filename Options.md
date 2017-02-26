@@ -24,11 +24,13 @@ $ a.out --help
 Usage: a.out [OPTIONS]  
 
 Options:  
-  --fruit STRING  (default: apple)
+  --fruit=STRING  (default: apple)
 
   --help          Show this message and exit.  
 
 $ a.out --fruit=orange
+Does the orange have a worm? No!
+$ a.out --fruit orange
 Does the orange have a worm? No!
 ~~~
 
@@ -46,7 +48,7 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --fruit FRUIT  type of fruit (default: apple)
+  --fruit=FRUIT  type of fruit (default: apple)
 
   --help         Show this message and exit.  
 ~~~
