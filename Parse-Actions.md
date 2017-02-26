@@ -45,7 +45,7 @@ Let's do some math!
 $ a.out --help
 usage: a.out [OPTIONS]
 Options:
-  -n, --number=NUM  numbers to multiply
+  -n, --number=NUM  numbers to multiply (default: 1)
 
   --help            Show this message and exit.
 
