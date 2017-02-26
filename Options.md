@@ -24,7 +24,7 @@ $ a.out --help
 Usage: a.out [OPTIONS]  
 
 Options:  
-  --fruit STRING  
+  --fruit STRING  (default: apple)
 
   --help          Show this message and exit.  
 
@@ -46,7 +46,7 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  --fruit FRUIT  type of fruit
+  --fruit FRUIT  type of fruit (default: apple)
 
   --help         Show this message and exit.  
 ~~~
