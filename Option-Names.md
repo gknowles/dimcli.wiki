@@ -42,7 +42,7 @@ Usage: a.out [OPTIONS] pear [apple]
   apple     apples are red
 
 Options:  
-  -a, --apple STRING          apples are red
+  -a, --apple=STRING          apples are red
   --apricot, --orange / -o, --no-orange  
                               oranges are orange
 
