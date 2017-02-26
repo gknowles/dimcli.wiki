@@ -37,7 +37,7 @@ Usage: a.out [OPTIONS] [apple...]
   apple     red fruit
 
 Options:
-  -o, --orange STRING  oranges
+  -o, --orange=STRING  oranges
 
   --help               Show this message and exit.
 
