@@ -23,8 +23,8 @@ And what it looks like:
 $ a.out --help  
 Usage: a.out [OPTIONS]  
 
-Options:  
-  --fruit STRING  type of fruit
+Options:
+  --fruit=STRING  type of fruit (default: apple)
   -w, --worm      make it icky
 
   --help          Show this message and exit.  
