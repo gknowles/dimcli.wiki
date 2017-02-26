@@ -38,8 +38,8 @@ $ a.out --help
 Usage: a.out [OPTIONS]
 
 Options:
-  -c, -n, --count INTEGER  times to say hello
-  --name STRING            who to greet
+  -c, -n, --count=INTEGER  times to say hello (default: 1)
+  --name STRING            who to greet (default: Unknown)
 
   --help                   Show this message and exit.
 
