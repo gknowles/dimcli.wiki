@@ -9,6 +9,10 @@ the option that should be the default.
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     string fruit;
+	// "~" is default option group for --help, --version, etc. It defaults to 
+	// an empty title, give it one so it doesn't look like more fruit.
+	cli.group("~").title("Other options");
+	cli.group("Type of fruit");
     cli.opt(&fruit, "o orange", "orange").desc("oranges").flagValue();
     cli.opt(&fruit, "a", "apple").desc("red fruit").flagValue(true); 
     if (!cli.parse(cerr, argc, argv))
@@ -23,10 +27,11 @@ Which looks like:
 $ a.out --help
 Usage: a.out [OPTIONS]
 
-Options:
-  -a            red fruit
+Type of fruit:
+  -a            red fruit (default)
   -o, --orange  oranges
 
+Other options:
   --help        Show this message and exit.
 
 $ a.out
