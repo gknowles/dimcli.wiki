@@ -20,5 +20,5 @@ $ a.out -vvv
 Verbosity: 3
 ~~~
 
-This could also be done with a [parse action](Parse Actions), but that seems
+This could also be done with a [parse action](Parse%20Actions), but that seems
 like more work.
