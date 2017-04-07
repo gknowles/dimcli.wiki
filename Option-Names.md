@@ -14,7 +14,7 @@ and all names may have modifier flags:
 | Flag | Type   | Description                                                     |
 | :--: |--------|-----------------------------------------------------------------|
 | !    | prefix | for boolean values, when setting the value it is first inverted |
-| ?    | prefix | for non-boolean named options, makes the value [optional](Optional Values) |
+| ?    | prefix | for non-boolean named options, makes the value [optional](Optional%20Values) |
 | .    | suffix | for long names, suppresses the implicit "no-" version           |
 
 By default, long names for boolean values get a second "no-" version implicitly
