@@ -3,10 +3,10 @@ Overview
 - [Home](Home)  
 
 Basics
-- [Basic Usage](Basic Usage)  
+- [Basic Usage](Basic%20Usage)  
 - [Options](Options)  
-- [External Variables](External Variables)  
-- [Option Names](Option Names)  
+- [External Variables](External_Variables)  
+- [Option Names](Option%20Names)  
 - [Positional Arguments](Positional Arguments)  
 - [Flag Arguments](Flag Arguments)  
 - [Vector Options](Vector Options)  
