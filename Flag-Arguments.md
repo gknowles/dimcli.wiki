@@ -7,7 +7,7 @@ ways:
   - explicitly using the "!" modifier
   - define a long name and use the implicitly created "no-" prefix version
 - use opt.flagValue() to set the value, see 
-  [feature switches](Feature Switches).
+  [feature switches](Feature%20Switches).
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
