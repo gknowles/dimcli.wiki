@@ -2,7 +2,7 @@ Sometimes you want an option to have a fixed set of possible values, such as
 for an enum. You use opt.choice() to add legal choices, one at a time, to an
 option.
 
-Choices are similar to [feature switches](Feature Switches) but instead of
+Choices are similar to [feature switches](Feature%20Switches) but instead of
 multiple boolean options populating a single variable it is a single 
 non-boolean option setting its variable to one of multiple values.
 
