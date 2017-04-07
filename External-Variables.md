@@ -36,4 +36,4 @@ Does the apple have a worm? Yes :(
 ~~~
 
 You can also point multiple "options" at the same variable, as is common with
-[feature switches](Feature Switches).
+[feature switches](Feature%20Switches).
