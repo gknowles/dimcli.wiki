@@ -1,5 +1,5 @@
 The main help page, and the help pages for subcommands, are built the same
-way and made up of the same six (not counting [option groups](Option Groups))
+way and made up of the same six (not counting [option groups](Option%20Groups))
 sections.
 
 | Section | Changed by | Description |
