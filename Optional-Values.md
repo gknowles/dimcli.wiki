@@ -1,4 +1,4 @@
-You use the '?' [flag](Option Names) on an argument name to indicate that
+You use the '?' [flag](Option%20Names) on an argument name to indicate that
 its value is optional. Only non-booleans can have optional values, booleans 
 are evaluated just on their presence or absence and don't otherwise have 
 values.
