@@ -29,7 +29,7 @@ int main(int argc, char * argv[]) {
         .parse([](auto & cli, auto & opt, const string & val) {
             int tmp = *opt; // save the old value
             if (!opt.parseValue(val)) // parse the new value into opt
-                return cli.badUsage("Bad '" + opt.from() + "' value: " + val);
+                return cli.badUsage("Bad '" + opt.from() + "' number: " + val);
             *opt *= tmp; // multiply old and new together
             return true;
         });
@@ -54,5 +54,5 @@ The product is: 1
 $ a.out -n3 -n2
 The product is: 6
 $ a.out -nx
-Error: Invalid '-n' value: x
+Error: Bad '-n' number: x
 ~~~
