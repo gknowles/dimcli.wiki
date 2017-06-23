@@ -46,10 +46,10 @@ static string color;
 ...
 
 int main(int argc, char * argv[]) {
-	Dim::Cli cli;
+    Dim::Cli cli;
     cli.opt(&yell, "yell").desc("Say it loud.");
-	cli.opt(&color, "color", "red").command("apple")
-	    .desc("Change color of the apple.");
+    cli.opt(&color, "color", "red").command("apple")
+        .desc("Change color of the apple.");
 	...
 ~~~
 
