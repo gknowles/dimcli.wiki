@@ -18,10 +18,10 @@ ostream & operator<< (ostream & os, const vector<T> & v) {
 
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-	// for oranges demonstrate using a separate vector
+    // for oranges demonstrate using a separate vector
     vector<string> oranges;
     cli.optVec(&oranges, "o orange").desc("oranges");
-	// for apples demonstrate just using the proxy object
+    // for apples demonstrate just using the proxy object
     auto & apples = cli.optVec<string>("[apple]").desc("red fruit");
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
@@ -54,5 +54,5 @@ auto & apples = cli.optVec<string>("[apple]").desc("red fruit");
 ...
 cout << "There were " << apples.size() << " apples." << endl;
 if (apples)
-	cout << "The first was " << apples[0] << endl;
+    cout << "The first was " << apples[0] << endl;
 ~~~
