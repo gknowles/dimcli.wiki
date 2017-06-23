@@ -5,16 +5,16 @@ One way to do it:
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
-	Dim::Cli cli;
-	cli.command("help");
-	cli.desc("This is how you get help. There could be more details.")
-	auto & cmd = cli.opt<string>("[command]").desc("Command to explain.");
-	cli.action([&cmd](auto & cli) {
-		return cli.printHelp(cout, {}, *cmd);
-	});
-	if (!cli.parse(argc, argv))
-		return cli.exitCode();
-	return cli.run();
+    Dim::Cli cli;
+    cli.command("help");
+    cli.desc("This is how you get help. There could be more details.")
+    auto & cmd = cli.opt<string>("[command]").desc("Command to explain.");
+    cli.action([&cmd](auto & cli) {
+        return cli.printHelp(cout, {}, *cmd);
+    });
+    if (!cli.parse(argc, argv))
+        return cli.exitCode();
+    return cli.run();
 }
 ~~~
 
