@@ -6,7 +6,7 @@ of the standard functions.
 ~~~ cpp
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
-    cli.helpOpt().desc("What you see is what you get.");
+    cli.helpOpt();
     if (!cli.parse(cerr, argc, argv))
         return cli.exitCode();
     return EX_OK;
@@ -14,6 +14,24 @@ int main(int argc, char * argv[]) {
 ~~~
 
 And when run...
+~~~ console
+$ a.out --help
+usage: a.out [OPTIONS]
+
+Options:
+  --help    Show this message and exit.
+~~~
+
+It can be modified like any other bool option.
+~~~ cpp
+cli.helpOpt().desc("What you see is what you get.");
+~~~
+~~~ cpp
+auto & help = cli.helpOpt();
+help.desc("What you see is what you get.");
+~~~
+
+Either of which gets you:
 ~~~ console
 $ a.out --help
 usage: a.out [OPTIONS]
