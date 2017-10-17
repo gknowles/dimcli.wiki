@@ -40,6 +40,7 @@ Let's... wash some socks?
 ~~~ console
 $ a.out --help
 usage: a.out [OPTIONS]
+
 Options:
   -socks=NUM  Number of socks, rounded up to even number.
 
