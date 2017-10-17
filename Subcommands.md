@@ -86,6 +86,7 @@ in command specific pages you see the whole thing:
 ~~~ console
 $ a.out apple --help
 usage: a.out apple [OPTIONS]
+
 Show apple. No other fruit.
 
 Options:
