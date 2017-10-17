@@ -44,6 +44,46 @@ Options:
   --version  Show version and exit.
 ~~~
 
+When you want to put a bundle of stuff in a separate source file, such as a 
+[command](Subcommands) and its options, it can be convenient to group them 
+into a single static struc.
+~~~ cpp
+// somefile.cpp
+static int myCmd(Dim::Cli & cli);
+
+static struct CmdOpts {
+    int option1;
+    string option2;
+    string option3;
+
+    CmdOpts() {
+        Cli cli;
+        cli.command("my").action(myCmd).desc("What my command does.");
+        cli.opt(&option1, "1 one", 1).desc("First option.");
+        cli.opt(&option2, "2", "two").desc("Second option.");
+        cli.opt(&option3, "three", "three").desc("Third option.");
+    }
+} s_opts;
+~~~
+
+Then in myCmd() and throughout the rest of somefile.cpp you can reference the 
+options as **s_opts.option1**, **s_opts.option2**, and **s_opts.option3**.
+
+And the help text will be:
+~~~ console
+$ a.out my --help
+usage: a.out my [OPTIONS]
+
+What my command does.
+
+Options:
+  -1, --one  First option. (default: 1)
+  -2         Second option. (default: two)
+  --three    Third option. (default: three)
+
+  --help     Show this message and exit.
+~~~
+
 #### Dim::CliLocal
 Although it was created for testing you can also use Dim::CliLocal, a 
 completely self-contained parser, if you need to redefine options, have 
