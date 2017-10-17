@@ -11,7 +11,6 @@ positional is the command, and the rest of the arguments are processed in the
 context of that command. Since the top level doesn't process positionals when 
 commands are present, it will assert in debug builds and ignore them in 
 release if positionals are defined.
-
 ~~~ cpp
 static auto & yell = Dim::Cli().opt<bool>("yell").desc("Say it loud.");
 static auto & color = Dim::Cli().opt<string>("color", "red")
@@ -39,7 +38,6 @@ int main(int argc, char * argv[]) {
 ~~~
 
 The same thing could also be done with external variables:
-
 ~~~ cpp
 static bool yell;
 static string color;
@@ -54,7 +52,6 @@ int main(int argc, char * argv[]) {
 ~~~
 
 The end result from the console:
-
 ~~~ console
 $ a.out
 Error: No command given.
