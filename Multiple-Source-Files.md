@@ -47,5 +47,5 @@ Options:
 #### Dim::CliLocal
 Although it was created for testing you can also use Dim::CliLocal, a 
 completely self-contained parser, if you need to redefine options, have 
-results from multiple parses at once, or otherwise need to avoid the shared 
+results from multiple parses at once, or otherwise avoid the shared 
 configuration.
