@@ -44,6 +44,7 @@ Let's do some math!
 ~~~ console
 $ a.out --help
 usage: a.out [OPTIONS]
+
 Options:
   -n, --number=NUM  numbers to multiply (default: 1)
 
