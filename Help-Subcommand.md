@@ -7,9 +7,8 @@ How to add it:
 int main(int argc, char * argv[]) {
     Dim::Cli cli;
     cli.helpCmd();
-    if (!cli.parse(argc, argv))
-        return cli.exitCode();
-    return cli.run();
+    cli.exec(cerr, argc, argv);
+    return cli.exitCode();
 }
 ~~~
 
