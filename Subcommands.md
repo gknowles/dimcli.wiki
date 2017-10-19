@@ -50,7 +50,7 @@ int main(int argc, char * argv[]) {
     ...
 ~~~
 
-Or if there's some additional argument checks or setup you need to do the 
+Or if there's some additional argument checks or setup you need to do, the 
 exec() call can be separate from parse():
 ~~~ cpp
     if (!cli.parse(cerr, argc, argv))
