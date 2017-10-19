@@ -34,7 +34,7 @@ Which gives you:
 
 ~~~ console
 $ a.out --help
-usage: test [OPTIONS]
+usage: a.out [OPTIONS]
 
 Options:
   --password=STRING  Password required for access.
