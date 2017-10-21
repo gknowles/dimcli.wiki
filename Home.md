@@ -2,9 +2,9 @@ C++ command line parser toolkit for kids of all ages.
 
 - can parse directly to any supplied (or implicitly created) variables 
   that are:
-  - default constructable
+  - default constructible
   - copyable
-  - assignable from std::string or has an istream extraction operator
+  - assignable from std::string or have an istream extraction operator
 - help generation
 - option definitions can be scattered across multiple files
 - git style subcommands
