@@ -3,7 +3,7 @@ a prompt also has some behaviors that are controlled by flags.
 
 | Flag           | Description                        |
 |----------------|------------------------------------|
-| kPromptHide    | hides the input fron the console   |
+| kPromptHide    | hides the input from the console   |
 | kPromptConfirm | require the value be entered twice |
 
 ~~~ cpp
