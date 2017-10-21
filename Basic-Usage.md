@@ -33,6 +33,6 @@ Does the apple have a worm? No!
 ~~~
 
 The EX_* constants (along with standard values) are in sysexits.h on most 
-unixes, althrough it may not be in any standard. Equivalent enum values
-Dim::kExitOk (0) and Dim::kExitUsage (64) are defined, which can be useful on 
-Windows where \<sysexits.h> doesn't exist.
+unixes, although it may not be in any standard. Equivalent enum values
+Dim\::kExitOk (0) and Dim\::kExitUsage (64) are defined, which can be useful 
+on Windows where \<sysexits.h> doesn't exist.
