@@ -2,9 +2,9 @@ Options don't have to be defined all in one source file, separate source
 files can each define options of interest to that file and get them populated
 when the command line is processed.
 
-When you instanticate Dim::Cli you're creating a handle to the globally 
-shared configuration. So multiple translation units can each create one and
-use it to update the shared configuration.
+When you instantiate Dim::Cli you're creating a handle to the globally shared 
+configuration. So multiple translation units can each create one and use it to 
+update the shared configuration.
 
 The following example has a logMsg function in log.cpp with its own "-1" 
 option while main.cpp registers "--version":
@@ -46,7 +46,7 @@ Options:
 
 When you want to put a bundle of stuff in a separate source file, such as a 
 [command](Subcommands) and its options, it can be convenient to group them 
-into a single static struc.
+into a single static struct.
 ~~~ cpp
 // somefile.cpp
 static int myCmd(Dim::Cli & cli);
@@ -83,9 +83,3 @@ Options:
 
   --help     Show this message and exit.
 ~~~
-
-#### Dim::CliLocal
-Although it was created for testing you can also use Dim::CliLocal, a 
-completely self-contained parser, if you need to redefine options, have 
-results from multiple parses at once, or otherwise avoid the shared 
-configuration.
