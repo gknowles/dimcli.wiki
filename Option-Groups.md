@@ -5,7 +5,7 @@ with the title and sort key equal to the name.
 
 Additionally there are two predefined option groups:
 
-| Name | Sort | Title     | Desciption                                 |
+| Name | Sort | Title     | Description                                 |
 |------|------|-----------|--------------------------------------------|
 | ""   | ""   | "Options" | Default group options are created          |
 | "~"  | "~"  | ""        | Footer group, default location for "--help" and "--version" |
