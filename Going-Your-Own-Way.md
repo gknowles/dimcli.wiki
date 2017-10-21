@@ -1,5 +1,5 @@
-If generated help doesn't work for you, you can override the builtin help 
-option with your own.
+If generated help doesn't work for you, you can override the built-in help 
+with your own.
 
 ~~~ cpp
 auto & help = cli.opt<bool>("help"); // or maybe "help." to suppress --no-help
