@@ -10,7 +10,7 @@ C++ command line parser toolkit for kids of all ages.
 - option definitions can be scattered across multiple files
 - git style subcommands
 - response files (requires `<filesystem>` support)
-- works with or without exceptions and RTTI
+- works with or without exceptions and RTTI enabled
 
 How does it feel?
 
