@@ -1,17 +1,16 @@
-C++ command line parser toolkit for kids of all ages. 
+C++ command line parser toolkit for kids of all ages.
 
 - GNU style command lines (-o, --output=FILE, etc.)
-- can parse directly to any supplied (or implicitly created) variables 
-  that are:
+- parses directly to any supplied (or implicitly created) variable that is:
   - default constructible
   - copyable
-  - assignable from std::string, have an istream extraction operator, or have
-    a specialization of Cli\::fromString\<T>() for their type
+  - assignable from string, has an istream extraction operator, or has a
+    specialization of Cli\::fromString\<T>()
 - help generation
 - option definitions can be scattered across multiple files
 - git style subcommands
-- response files
-- works with exceptions and/or RTTI enabled or disabled
+- response files (requires `<filesystem>` support)
+- works with or without exceptions and RTTI
 
 How does it feel?
 
@@ -33,7 +32,7 @@ int main(int argc, char * argv[]) {
     return 0;
 }
 ~~~
-What it does when run: 
+What it does when run:
 
 ~~~ console
 $ a.out -x
