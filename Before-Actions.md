@@ -1,15 +1,15 @@
-It's unusual to want a before action. They operate on the entire argument 
-list, after environment variable and response file expansion, but before any 
+It's unusual to want a before action. They operate on the entire argument
+list, after environment variable and response file expansion, but before any
 individual arguments are parsed. The before action should:
 
 - Inspect and possibly modify the raw arguments. The args are guaranteed to
-  start out valid, but be careful that it still starts with a program name 
+  start out valid, but be careful that it still starts with a program name
   in arg0 when you're done.
 - Call cli.badUsage() with an error message for problems.
 - Return false if the program should stop, otherwise true.
 
-There can be any number of before actions, they are executed in the order 
-they were added.
+There can be any number of before actions, they are executed in the order
+they are added.
 
 Let's test for empty command lines and add "--help" to them. But first, our
 "before" program:
@@ -40,11 +40,10 @@ Error: Missing argument: value
 
 Now add the before action:
 ~~~ cpp
-auto & val = cli.opt<string>("<value>").desc("It's required!");
 cli.before([](Cli &, vector<string> & args) {
     if (args.size() == 1) // it's just the program name?
         args.push_back("--help");
-    return true; 
+    return true;
 }
 ~~~
 
