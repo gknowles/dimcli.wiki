@@ -44,7 +44,7 @@ cli.before([](Cli &, vector<string> & args) {
     if (args.size() == 1) // it's just the program name?
         args.push_back("--help");
     return true;
-}
+});
 ~~~
 
 And missing arguments are a thing of the past...
