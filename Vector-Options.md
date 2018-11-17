@@ -1,13 +1,13 @@
-Allows for an unlimited (or specific) number of values to be returned in a 
-vector. Vector options are declared using cli.optVec() which binds to a 
+Allows for an unlimited (or specific) number of values to be returned in a
+vector. Vector options are declared using cli.optVec() which binds to a
 std::vector\<T>.
 
-Example: 
+Example:
 
 ~~~ cpp
 // printing a comma separated list is annoying...
-template<typename T> 
-ostream & operator<< (ostream & os, const vector<T> & v) {
+template<typename T>
+ostream & operator<< (ostream & os, vector<T> const & v) {
     auto i = v.begin(), e = v.end();
     if (i != e) {
         os << *i++;
@@ -45,8 +45,8 @@ $ a.out -o mandarin -onavel "red delicious" honeycrisp
 Comparing (red delicious, honeycrisp) and (mandarin, navel).
 ~~~
 
-While the * and -> operators get you full access to the underlying vector, 
-size() and [] are also available directly on the OptVec<T>. Which may 
+While the * and -> operators get you full access to the underlying vector,
+size() and [] are also available directly on the OptVec<T>. Which may
 occasionally save a little bit of typing.
 
 ~~~ cpp
