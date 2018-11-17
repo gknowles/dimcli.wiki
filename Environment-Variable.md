@@ -1,5 +1,6 @@
-You can specify an environment variable that will have its contents 
-prepended to the command line. 
+You can specify an environment variable that will have its contents
+prepended to the command line. This happens before response file expansion
+and any before actions.
 
 ~~~ cpp
 int main(int argc, char * argv[]) {
@@ -14,12 +15,12 @@ int main(int argc, char * argv[]) {
     return EX_OK;
 }
 ~~~
-The same can also be done manually, as shown below. This is a good starting 
+The same can also be done manually, as shown below. This is a good starting
 point if you need something slightly different:
 
 ~~~ cpp
 vector<string> args = cli.toArgv(argc, argv);
-if (const char * eopts = getenv("AOUT_OPTS")) {
+if (char const * eopts = getenv("AOUT_OPTS")) {
     vector<string> eargs = cli.toArgv(eopts);
     // Insert the environment args after arg0 (program name) but before
     // the rest of the command line.
@@ -28,6 +29,19 @@ if (const char * eopts = getenv("AOUT_OPTS")) {
 if (!cli.parse(cerr, args))
     return cli.exitCode();
 ~~~
+
+Or as a before action (after response file expansion):
+~~~ cpp
+cli.before([](Cli &, vector<string> & args) {
+    if (char const * eopts = getenv("AOUT_OPTS")) {
+        vector<string> eargs = cli.toArgv(eopts);
+        args.insert(args.begin() + 1, eargs.begin(), eargs.end());
+    }
+});
+if (!cli.parse(cerr, args))
+    return cli.exitCode();
+~~~
+
 How this works:
 
 ~~~ console
